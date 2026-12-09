@@ -1,19 +1,18 @@
 
 class Solution:
     def matchReplacement(self, s: str, sub: str, mappings: List[List[str]]) -> bool:
-        allowed = [set() for _ in range(128)]
-
-        for i in range(128):
-            allowed[i].add(chr(i))
+        allowed = [1 << i for i in range(128)]
 
         for a, b in mappings:
-            allowed[ord(a)].add(b)
+            allowed[ord(a)] |= 1 << ord(b)
 
-        m = len(sub)
+        n, m = len(s), len(sub)
+        codes = [allowed[ord(c)] for c in sub]
+        target = [ord(c) for c in s]
 
-        for i in range(len(s) - m + 1):
-            for j, c in enumerate(sub):
-                if s[i + j] not in allowed[ord(c)]:
+        for i in range(n - m + 1):
+            for j in range(m):
+                if not (codes[j] >> target[i + j] & 1):
                     break
             else:
                 return True
