@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1386-cinema-seat-allocation](https://github.com/bandiarunkumar/DSA/tree/master/1386-cinema-seat-allocation) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/bandiarunkumar/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2256-minimum-average-difference](https://github.com/bandiarunkumar/DSA/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/bandiarunkumar/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/bandiarunkumar/DSA/tree/master/2301-match-substring-after-replacement) |
 ## Sorting
 |  |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/bandiarunkumar/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1386-cinema-seat-allocation](https://github.com/bandiarunkumar/DSA/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/bandiarunkumar/DSA/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [2295-replace-elements-in-an-array](https://github.com/bandiarunkumar/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/bandiarunkumar/DSA/tree/master/2301-match-substring-after-replacement) |
 ## Greedy
 |  |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/bandiarunkumar/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bandiarunkumar/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
 |  |
