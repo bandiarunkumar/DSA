@@ -1,11 +1,12 @@
 
 class Solution:
     def arrayChange(self, nums, operations):
-        pos = {v: i for i, v in enumerate(nums)}
+        mp = {}
 
-        for x, y in operations:
-            i = pos.pop(x)
-            nums[i] = y
-            pos[y] = i
+        for x, y in operations[::-1]:
+            mp[x] = mp.get(y, y)
+
+        for i in range(len(nums)):
+            nums[i] = mp.get(nums[i], nums[i])
 
         return nums
