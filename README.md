@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/bandiarunkumar/DSA/tree/master/0020-valid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/bandiarunkumar/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/bandiarunkumar/DSA/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bandiarunkumar/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/bandiarunkumar/DSA/tree/master/0020-valid-parentheses) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bandiarunkumar/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -89,4 +91,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/bandiarunkumar/DSA/tree/master/2301-match-substring-after-replacement) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/bandiarunkumar/DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
