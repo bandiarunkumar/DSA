@@ -1,11 +1,11 @@
 
 class Solution:
-    def arrayChange(self, nums: List[int], operations: List[List[int]]) -> List[int]:
-        pos = {num: i for i, num in enumerate(nums)}
+    def arrayChange(self, nums, operations):
+        pos = {v: i for i, v in enumerate(nums)}
 
-        for old, new in operations:
-            idx = pos.pop(old)
-            nums[idx] = new
-            pos[new] = idx
+        for x, y in operations:
+            i = pos.pop(x)
+            nums[i] = y
+            pos[y] = i
 
         return nums
