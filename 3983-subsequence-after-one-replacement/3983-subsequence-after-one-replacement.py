@@ -5,30 +5,40 @@ class Solution:
         if n > m:
             return False
 
-        left = [m] * (n + 1)
-        left[0] = -1
+        left = [-1] * (n + 1)
+        j = 0
 
-        i = 0
-        for j, ch in enumerate(t):
-            if i < n and s[i] == ch:
-                i += 1
-                left[i] = j
+        for i in range(n):
+            while j < m and t[j] != s[i]:
+                j += 1
 
-        if i == n:
+            if j == m:
+                break
+
+            left[i + 1] = j
+            j += 1
+
+        if left[n] != -1:
             return True
 
-        right = [-1] * (n + 1)
-        right[n] = m
+        q = m
 
-        j = n - 1
-        for p in range(m - 1, -1, -1):
-            if j >= 0 and s[j] == t[p]:
-                right[j] = p
-                j -= 1
+        for i in range(n - 1, -1, -1):
 
-        for k in range(n):
-            if left[k] != m and right[k + 1] != -1:
-                if left[k] + 1 < right[k + 1]:
-                    return True
+            end = left[i]
+
+            if (i == 0 or end != -1) and q - end >= 2:
+                return True
+
+            
+            p = q - 1
+
+            while p >= 0 and t[p] != s[i]:
+                p -= 1
+
+            if p < 0:
+                break
+
+            q = p
 
         return False
