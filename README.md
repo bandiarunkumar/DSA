@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/bandiarunkumar/DSA/tree/master/0020-valid-parentheses) |
+| [0214-shortest-palindrome](https://github.com/bandiarunkumar/DSA/tree/master/0214-shortest-palindrome) |
 | [1202-smallest-string-with-swaps](https://github.com/bandiarunkumar/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/bandiarunkumar/DSA/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bandiarunkumar/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/bandiarunkumar/DSA/tree/master/0214-shortest-palindrome) |
 | [2301-match-substring-after-replacement](https://github.com/bandiarunkumar/DSA/tree/master/2301-match-substring-after-replacement) |
 ## Bracket Sequences
 |  |
@@ -110,4 +112,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3983-subsequence-after-one-replacement](https://github.com/bandiarunkumar/DSA/tree/master/3983-subsequence-after-one-replacement) |
+## Rolling Hash
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/bandiarunkumar/DSA/tree/master/0214-shortest-palindrome) |
+## Hash Function
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/bandiarunkumar/DSA/tree/master/0214-shortest-palindrome) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/bandiarunkumar/DSA/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/bandiarunkumar/DSA/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/bandiarunkumar/DSA/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
