@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/bandiarunkumar/DSA/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/bandiarunkumar/DSA/tree/master/0503-next-greater-element-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/bandiarunkumar/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1386-cinema-seat-allocation](https://github.com/bandiarunkumar/DSA/tree/master/1386-cinema-seat-allocation) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/bandiarunkumar/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/bandiarunkumar/DSA/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/bandiarunkumar/DSA/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/bandiarunkumar/DSA/tree/master/0503-next-greater-element-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bandiarunkumar/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/bandiarunkumar/DSA/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/bandiarunkumar/DSA/tree/master/0503-next-greater-element-ii) |
 ## Two Pointers
 |  |
 | ------- |
