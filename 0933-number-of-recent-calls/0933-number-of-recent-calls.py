@@ -7,9 +7,6 @@ class RecentCounter:
     def ping(self, t: int) -> int:
         q = self.q
         q.append(t)
-        limit = t - 3000
-
-        while q[0] < limit:
+        while q[0] < t - 3000:
             q.popleft()
-
-        return len(q)
+        return q.__len__()
