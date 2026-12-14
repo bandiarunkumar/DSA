@@ -7,9 +7,12 @@ class RecentCounter:
         self.q = deque()
 
     def ping(self, t: int) -> int:
-        self.q.append(t)
+        q = self.q
+        q.append(t)
 
-        while self.q and self.q[0] < t - 3000:
-            self.q.popleft()
+        limit = t - 3000
 
-        return len(self.q)
+        while q[0] < limit:
+            q.popleft()
+
+        return len(q)
