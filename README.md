@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/bandiarunkumar/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1386-cinema-seat-allocation](https://github.com/bandiarunkumar/DSA/tree/master/1386-cinema-seat-allocation) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/bandiarunkumar/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/bandiarunkumar/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/bandiarunkumar/DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/bandiarunkumar/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/bandiarunkumar/DSA/tree/master/2301-match-substring-after-replacement) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bandiarunkumar/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/bandiarunkumar/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -140,4 +142,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/bandiarunkumar/DSA/tree/master/0214-shortest-palindrome) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/bandiarunkumar/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
