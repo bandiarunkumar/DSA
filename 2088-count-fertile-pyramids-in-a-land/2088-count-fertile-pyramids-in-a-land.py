@@ -8,7 +8,8 @@ class Solution:
             ans = 0
 
             for i in range(m):
-                prev = dp[:]
+                prev = dp
+                dp = [0] * n
 
                 for j in range(n):
                     if g[i][j]:
@@ -20,9 +21,8 @@ class Solution:
                             )
                         else:
                             dp[j] = 1
+
                         ans += dp[j] - 1
-                    else:
-                        dp[j] = 0
 
             return ans
 
