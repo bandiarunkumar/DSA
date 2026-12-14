@@ -1,12 +1,17 @@
-from collections import deque
-
 class RecentCounter:
     def __init__(self):
-        self.q = deque()
+        self.q = []
+        self.head = 0
 
     def ping(self, t: int) -> int:
         q = self.q
         q.append(t)
-        while q[0] < t - 3000:
-            q.popleft()
-        return q.__len__()
+
+        head = self.head
+        limit = t - 3000
+
+        while q[head] < limit:
+            head += 1
+
+        self.head = head
+        return len(q) - head
