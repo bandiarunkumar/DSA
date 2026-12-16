@@ -1,37 +1,32 @@
 
 class Solution:
-    def longestSubarray(self, nums):
+    def longestSubarray(self, nums: list[int]) -> int:
         n = len(nums)
-        left = [1] * n
-        ans = 1
+        if n <= 2:
+            return n
 
-        for i in range(1, n):
-            if nums[i] >= nums[i - 1]:
-                left[i] = left[i - 1] + 1
+        best = 2
+        p = -(nums[0] <= nums[1])
+        j = p + 1
 
-            if left[i] > ans:
-                ans = left[i]
+        for i in range(2, n):
+            if nums[i - 1] <= nums[i]:
+                continue
 
-        right = 0
+            length = i - p
+            if length > best:
+                best = length
 
-        for i in range(n - 1, -1, -1):
-            l = left[i - 1] if i > 0 else 0
-
-            if l + 1 > ans:
-                ans = l + 1
-
-            if right + 1 > ans:
-                ans = right + 1
-
-            if 0 < i < n - 1 and nums[i - 1] <= nums[i + 1]:
-                curr = l + right + 1
-
-                if curr > ans:
-                    ans = curr
-
-            if i < n - 1 and nums[i] <= nums[i + 1]:
-                right += 1
+            if (nums[i - 2] <= nums[i] or
+                    (i + 1 < n and nums[i - 1] <= nums[i + 1])):
+                p = j
             else:
-                right = 1
+                p = i - 1
 
-        return ans
+            j = i
+
+        if p < 0:
+            return n
+
+        length = n - p
+        return max(length, best)
