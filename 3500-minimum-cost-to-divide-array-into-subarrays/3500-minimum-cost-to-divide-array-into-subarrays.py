@@ -2,7 +2,6 @@
 class Solution:
     def minimumCost(self, nums: List[int], cost: List[int], k: int) -> int:
         n = len(nums)
-
         p = [0] * (n + 1)
         c = [0] * (n + 1)
 
@@ -11,33 +10,33 @@ class Solution:
             c[i + 1] = c[i] + cost[i]
 
         total = c[n]
-        q = [(0, -k * total)]
+        m = [0]
+        b = [-k * total]
         head = 0
         dp = [0] * (n + 1)
-
-        def value(line, x):
-            return line[0] * x + line[1]
 
         for i in range(1, n + 1):
             x = p[i] + k
 
-            while head + 1 < len(q) and value(q[head], x) >= value(q[head + 1], x):
+            while head + 1 < len(m) and m[head] * x + b[head] >= m[head + 1] * x + b[head + 1]:
                 head += 1
 
-            dp[i] = p[i] * c[i] + k * total + value(q[head], x)
+            dp[i] = p[i] * c[i] + k * total + m[head] * x + b[head]
 
-            new = (-c[i], dp[i])
+            nm = -c[i]
+            nb = dp[i]
 
-            while len(q) - head >= 2:
-                m1, b1 = q[-2]
-                m2, b2 = q[-1]
-                m3, b3 = new
+            while len(m) - head >= 2:
+                m1, m2 = m[-2], m[-1]
+                b1, b2 = b[-2], b[-1]
 
-                if (b2 - b1) * (m2 - m3) >= (b3 - b2) * (m1 - m2):
-                    q.pop()
+                if (b2 - b1) * (m2 - nm) >= (nb - b2) * (m1 - m2):
+                    m.pop()
+                    b.pop()
                 else:
                     break
 
-            q.append(new)
+            m.append(nm)
+            b.append(nb)
 
         return dp[n] + k * total
