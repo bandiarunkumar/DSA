@@ -2,29 +2,28 @@
 class Solution:
     def minimumCost(self, nums: List[int], cost: List[int], k: int) -> int:
         n = len(nums)
-        p = [0] * (n + 1)
-        c = [0] * (n + 1)
+        total = sum(cost)
 
-        for i in range(n):
-            p[i + 1] = p[i] + nums[i]
-            c[i + 1] = c[i] + cost[i]
-
-        total = c[n]
         m = [0]
         b = [-k * total]
         head = 0
-        dp = [0] * (n + 1)
 
-        for i in range(1, n + 1):
-            x = p[i] + k
+        pn = pc = ans = 0
 
-            while head + 1 < len(m) and m[head] * x + b[head] >= m[head + 1] * x + b[head + 1]:
+        for i in range(n):
+            pn += nums[i]
+            pc += cost[i]
+            x = pn + k
+
+            while head + 1 < len(m):
+                if m[head] * x + b[head] <= m[head + 1] * x + b[head + 1]:
+                    break
                 head += 1
 
-            dp[i] = p[i] * c[i] + k * total + m[head] * x + b[head]
+            ans = pn * pc + k * total + m[head] * x + b[head]
 
-            nm = -c[i]
-            nb = dp[i]
+            nm = -pc
+            nb = ans
 
             while len(m) - head >= 2:
                 m1, m2 = m[-2], m[-1]
@@ -39,4 +38,4 @@ class Solution:
             m.append(nm)
             b.append(nb)
 
-        return dp[n] + k * total
+        return ans + k * total
